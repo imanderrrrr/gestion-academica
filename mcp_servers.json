@@ -1,0 +1,14 @@
+{
+  "filesystem": {
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-filesystem", "./data"]
+  },
+  "google-calendar": {
+    "command": "npx",
+    "args": ["-y", "@anthropic/mcp-server-google-calendar"]
+  },
+  "gmail": {
+    "command": "npx",
+    "args": ["-y", "@anthropic/mcp-server-gmail"]
+  }
+}

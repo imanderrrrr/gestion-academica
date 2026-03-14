@@ -1,0 +1,6 @@
+google-generativeai
+python-dotenv
+pandas
+python-dateutil
+mcp
+pytest
